@@ -1,0 +1,14 @@
+-in:file:fasta           data_examples/sequences/P2X1.fasta
+-in:file:alignment       data_examples/alignments/P2X1-5SVJ.grishin
+-cm:aln_format           grishin
+-in:file:template_pdb    data_examples/templates/5SVJ_A_0001.pdb
+-in:file:fullatom
+-symmetry_definition     data_examples/symmetry/trimer_c3.symm
+-in:file:spanfile        data_examples/membrane/P2X1.span
+-membrane:no_interpolate_Mpair
+-membrane:Menv_penalties
+-score:weights           score_membrane.wts
+-out:pdb
+-out:path:pdb            results/homology/models
+-out:file:scorefile      results/homology/scores/score.sc
+-nstruct                 20

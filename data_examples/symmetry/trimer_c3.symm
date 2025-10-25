@@ -1,0 +1,10 @@
+symmetry_name c3
+E = 3
+anchor_residue 1
+start
+subunits 3
+set_dof BASE_JUMP x y z angle_x angle_y angle_z
+set_jump_group symdof BASE_JUMP
+connect_virtual pos
+virtual_coordinate 0.0 0.0 0.0
+end
