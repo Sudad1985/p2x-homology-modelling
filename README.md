@@ -51,7 +51,6 @@ The project demonstrates how to prepare sequences, alignments, templates, and fr
 
 ## 👤 Author
 
-- **Sudad Dayl**  
-  Student at OTH Amberg  
+- **Sudad Dayl**    
   GitHub: [Sudad1985](https://github.com/Sudad1985)  
   📧 Email: sudaddayl@gmail.com
