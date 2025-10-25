@@ -1,4 +1,6 @@
-# P2X1 spanfile (example)
-2  404
+# P2X1 spanfile (example) — two antiparallel TM helices
+# nspan transmembrane-spans  sequence-length
+2  399
+# start  end
 21 41
 327 347

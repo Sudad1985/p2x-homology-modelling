@@ -1,8 +1,13 @@
 symmetry_name c3
 E = 3
 anchor_residue 1
+
+# Rotational symmetry around Z by 120°
 start
 subunits 3
+# definitions for subunit transforms
+# Rosetta will interpret these as rigid-body transforms; this is a placeholder.
+# Please regenerate with make_symmdef_file.py for accurate coordinates.
 set_dof BASE_JUMP x y z angle_x angle_y angle_z
 set_jump_group symdof BASE_JUMP
 connect_virtual pos
